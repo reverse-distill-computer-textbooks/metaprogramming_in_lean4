@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Start here",
+    "file": "chapters/start.md",
+    "part": "Guide"
+  },
+  {
+    "title": "01 · Introduction",
+    "file": "chapters/01.md",
+    "part": "Main"
+  },
+  {
+    "title": "02 · Overview",
+    "file": "chapters/02.md",
+    "part": "Main"
+  },
+  {
+    "title": "03 · Expressions",
+    "file": "chapters/03.md",
+    "part": "Main"
+  },
+  {
+    "title": "04 · MetaM",
+    "file": "chapters/04.md",
+    "part": "Main"
+  },
+  {
+    "title": "05 · Syntax",
+    "file": "chapters/05.md",
+    "part": "Main"
+  },
+  {
+    "title": "06 · Macros",
+    "file": "chapters/06.md",
+    "part": "Main"
+  },
+  {
+    "title": "07 · Elaboration",
+    "file": "chapters/07.md",
+    "part": "Main"
+  },
+  {
+    "title": "08 · Embedding DSLs By Elaboration",
+    "file": "chapters/08.md",
+    "part": "Main"
+  },
+  {
+    "title": "09 · Tactics",
+    "file": "chapters/09.md",
+    "part": "Main"
+  },
+  {
+    "title": "10 · Lean4 Cheat-sheet",
+    "file": "chapters/10.md",
+    "part": "Main"
+  },
+  {
+    "title": "11 · Options",
+    "file": "chapters/11.md",
+    "part": "Extra"
+  },
+  {
+    "title": "12 · Pretty Printing",
+    "file": "chapters/12.md",
+    "part": "Extra"
+  },
+  {
+    "title": "13 · Expressions: independent practice",
+    "file": "chapters/13.md",
+    "part": "Independent practice"
+  },
+  {
+    "title": "14 · MetaM: independent practice",
+    "file": "chapters/14.md",
+    "part": "Independent practice"
+  },
+  {
+    "title": "15 · Syntax: independent practice",
+    "file": "chapters/15.md",
+    "part": "Independent practice"
+  },
+  {
+    "title": "16 · Elaboration: independent practice",
+    "file": "chapters/16.md",
+    "part": "Independent practice"
+  },
+  {
+    "title": "17 · Tactics: independent practice",
+    "file": "chapters/17.md",
+    "part": "Independent practice"
+  }
+]

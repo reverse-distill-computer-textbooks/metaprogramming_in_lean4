@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180" role="img" aria-labelledby="t d">
+<title id="t">Caller and macro bindings stay separate</title><desc id="d">The caller reference held evaluates to 4. Its sum with 1 becomes 5. Only the generated addition uses the fresh macro binding, twice.</desc>
+<rect x="1" y="1" width="618" height="178" rx="16" fill="#edf4ff" stroke="#375681"/>
+<g fill="#15283d" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="310" y="45" font-size="22">Caller scope and generated scope are distinct</text>
+<text x="108" y="97" font-size="20">caller held = 4</text>
+<text x="306" y="97" font-size="20">argument: 4 + 1</text>
+<text x="517" y="97" font-size="20">fresh held = 5</text>
+<text x="310" y="148" font-size="19">Generated addition uses 5 + 5, not 4 + 4.</text>
+<text x="208" y="97" font-size="23">→</text><text x="416" y="97" font-size="23">→</text>
+</g></svg>
